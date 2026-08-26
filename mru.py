@@ -1,4 +1,4 @@
-"""Modulo para el calculo de posicion en tiro parabolico."""
+"""Modulo para el calculo de MRU."""
 
 import math
 
@@ -25,3 +25,15 @@ def calcular_velocidad(
     """
     velocidad = (Posicion_final - Posicion_inicial) / tiempo
     return velocidad
+
+
+def calcular_tiempo(
+    Posicion_inicial: float,
+    Posicion_final: float,
+    velocidad: float,
+) -> float:
+    """Calcula el tiempo de un objeto en movimiento rectilineo uniforme.
+    Fórmula: t = (x - x0) / v
+    """
+    tiempo = (Posicion_final - Posicion_inicial) / velocidad
+    return tiempo
