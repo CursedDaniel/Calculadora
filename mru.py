@@ -13,3 +13,15 @@ def calcular_posicion(
     """
     posicion_final = Posicion_inicial + velocidad * tiempo
     return posicion_final
+
+
+def calcular_velocidad(
+    Posicion_inicial: float,
+    Posicion_final: float,
+    tiempo: float,
+) -> float:
+    """Calcula la velocidad de un objeto en movimiento rectilineo uniforme.
+    Fórmula: v = (x - x0) / t
+    """
+    velocidad = (Posicion_final - Posicion_inicial) / tiempo
+    return velocidad
